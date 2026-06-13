@@ -2,7 +2,7 @@ import { MongoClient, ObjectId } from "mongodb";
 
 async function dbConnection() {
   try {
-    const client = new MongoClient("mongodb+srv://maryammamdouh2002_db:Maryam%402002@cluster0.duofh22.mongodb.net/?appName=Cluster0/SocialMediaDB");
+    const client = new MongoClient(<Mango_Atlas_URL>);
     await client.connect();
 
     console.log("DB connected");
